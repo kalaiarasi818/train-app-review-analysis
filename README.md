@@ -2,7 +2,7 @@
 
 An analysis of 2,956 Google Play reviews (Nov 15 to 20, 2026) showing what users of IRCTC, ixigo and ConfirmTkt complain about, with the AI's labels checked against 100 reviews labelled by hand.
 
-![Dashboard](images/dashboard.png)
+![Dashboard](dashboard.png)
 
 ## Question and short answer
 
